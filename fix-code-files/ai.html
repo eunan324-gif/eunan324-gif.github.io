@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>인공지능 | 우리의 홈페이지</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="ai.css">
+</head>
+<body>
+
+  <!-- ===== 아이콘 모음 ===== -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 7h3l2-3h6l2 3h3v13H4z"/><circle cx="12" cy="13" r="4"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 5c3-1 7-1 10 1 3-2 7-2 10-1v14c-3-1-7-1-10 1-3-2-7-2-10-1z"/><path d="M12 6v14"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.5 1 2.5h6c0-1 .2-1.7 1-2.5A6 6 0 0 0 12 3z"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></symbol>
+    <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M4 4l17 8-17 8 3-8z"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m3 17 5-5 4 4 3-3 6 6"/><circle cx="16" cy="9" r="1.6"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5M9 12h7M9 15.5h7M9 19h4"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m10 8.5 5.5 3.5-5.5 3.5z"/></symbol>
+    <symbol id="i-diamond" viewBox="0 0 24 24"><path d="M12 2 22 12 12 22 2 12z"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2c.9 5.2 3.3 7.8 10 10-6.7 2.2-9.1 4.8-10 10-.9-5.2-3.3-7.8-10-10 6.7-2.2 9.1-4.8 10-10z"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></symbol>
+  </svg>
+
+  <!-- ===== 상단 메뉴바 ===== -->
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">B</span>
+        <span class="logo-text">홈페이지</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="index.html"><svg class="ic"><use href="#i-home"/></svg>홈</a>
+        <a href="photo.html"><svg class="ic"><use href="#i-camera"/></svg>사진</a>
+        <a href="review.html"><svg class="ic"><use href="#i-book"/></svg>감상문</a>
+        <a href="ai.html" class="active"><svg class="ic"><use href="#i-bulb"/></svg>인공지능</a>
+        <a href="blog.html"><svg class="ic"><use href="#i-globe"/></svg>블로그</a>
+        <a href="music.html"><svg class="ic"><use href="#i-music"/></svg>음악</a>
+      </nav>
+      <div class="header-right">
+        <form class="search" onsubmit="return false">
+          <input type="text" placeholder="검색해보세요!">
+          <button type="submit" aria-label="검색"><svg class="ic"><use href="#i-search"/></svg></button>
+        </form>
+        <a href="#" class="user-btn" aria-label="내 정보"><svg class="ic"><use href="#i-user"/></svg></a>
+        <button class="menu-btn" id="menuBtn" aria-label="메뉴 열기"><svg class="ic"><use href="#i-menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== 인공지능 배너 ===== -->
+  <section class="a-hero">
+    <div class="a-hero-text">
+      <img class="a-robot" src="ai-robot.png" alt="">
+      <div>
+        <h1>인공지능</h1>
+        <p>AI와 함께하는<br>더 스마트한 세상!</p>
+      </div>
+    </div>
+
+    <!-- 떠 있는 유리 카드 장식 -->
+    <div class="glass g1"><span class="bar w1"></span><span class="bar w2"></span><svg class="ic"><use href="#i-play"/></svg></div>
+    <div class="glass g2"><span class="bar w3"></span><svg class="ic"><use href="#i-image"/></svg></div>
+    <div class="glass g3"><span class="bar w1"></span><span class="bar w2"></span><span class="bar w4"></span></div>
+    <span class="cube c1"></span><span class="cube c2"></span><span class="cube c3"></span>
+
+    <img class="a-hero-img" src="ai-hero.png" alt="생각하는 캐릭터">
+    <img class="a-bot" src="ai-bot.png" alt="">
+    <svg class="ic fill a-spark"><use href="#i-spark"/></svg>
+    <span class="a-bubble"></span>
+  </section>
+
+  <!-- ===== 본문 ===== -->
+  <main class="a-layout">
+
+    <!-- 챗봇 -->
+    <section class="a-box a-chat">
+      <h2><svg class="ic fill dia"><use href="#i-diamond"/></svg>AI 챗봇과 대화하기</h2>
+      <div class="a-chat-inner">
+        <div class="a-msgs" id="msgs">
+          <div class="msg bot">
+            <img src="ai-robot.png" alt="">
+            <p><strong>인사해보세요!</strong><br>무엇이든 물어보세요!</p>
+          </div>
+        </div>
+        <div class="a-chips" id="chips">
+          <button>안녕?</button><button>너는 누구야?</button><button>음악 추천해 줘</button>
+          <button>오늘 날짜</button><button>12 * 34 계산해 줘</button>
+        </div>
+        <p class="a-tip">💡 제가 모르는 질문은 ChatGPT로 연결해 드려요. (새 탭으로 열려요)</p>
+        <form class="a-input" id="chatForm">
+          <input id="chatInput" placeholder="메시지를 입력하세요..." autocomplete="off">
+          <button aria-label="보내기"><svg class="ic fill"><use href="#i-send"/></svg></button>
+        </form>
+      </div>
+    </section>
+
+    <!-- 도구 모음 -->
+    <section class="a-box a-tools">
+      <h2><svg class="ic fill dia"><use href="#i-diamond"/></svg>AI 도구 모음</h2>
+      <div class="a-tool-grid">
+        <button class="a-tool" data-tool="image"><span><svg class="ic"><use href="#i-image"/></svg></span>이미지 생성</button>
+        <button class="a-tool" data-tool="summary"><span><svg class="ic"><use href="#i-doc"/></svg></span>텍스트 요약</button>
+        <button class="a-tool" data-tool="translate"><span><svg class="ic"><use href="#i-globe"/></svg></span>번역하기</button>
+        <button class="a-tool" data-tool="code"><span><svg class="ic"><use href="#i-code"/></svg></span>코드 작성기</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== 도구 창 ===== -->
+  <div class="a-modal" id="modal" hidden>
+    <div class="a-modal-box">
+      <button class="a-close" id="mClose" aria-label="닫기"><svg class="ic"><use href="#i-close"/></svg></button>
+
+      <!-- 이미지 생성 -->
+      <div class="tool" data-panel="image">
+        <h3><svg class="ic"><use href="#i-image"/></svg>이미지 생성 <small>연습 버전</small></h3>
+        <p class="desc">단어를 입력하고 <b>그리기</b>를 누르면 그 단어만의 색과 무늬로 그림을 만들어요.<br>
+          진짜 AI 그림이 필요하면 <b>ChatGPT로 그리기</b>를 눌러 보세요. ChatGPT가 새 탭으로 열려요.</p>
+        <div class="row">
+          <input id="imgText" placeholder="예) 여름 바다, 고양이, 내 이름" value="파란 하늘">
+          <button class="btn" id="imgGo">그리기</button>
+          <button class="btn gpt" id="imgGpt">ChatGPT로 그리기 ↗</button>
+        </div>
+        <canvas id="imgCanvas" width="640" height="400"></canvas>
+        <button class="btn sub" id="imgSave"><svg class="ic"><use href="#i-download"/></svg>그림 저장하기</button>
+      </div>
+
+      <!-- 텍스트 요약 -->
+      <div class="tool" data-panel="summary">
+        <h3><svg class="ic"><use href="#i-doc"/></svg>텍스트 요약</h3>
+        <p class="desc">긴 글을 붙여 넣으면, 자주 나온 낱말이 많은 중요한 문장을 골라 짧게 줄여 줘요.</p>
+        <textarea id="sumText" rows="8" placeholder="요약할 글을 붙여 넣으세요."></textarea>
+        <div class="row">
+          <label>문장 수 <select id="sumN"><option>1</option><option selected>2</option><option>3</option><option>5</option></select></label>
+          <button class="btn" id="sumGo">요약하기</button>
+        </div>
+        <div class="result" id="sumOut">요약 결과가 여기에 나와요.</div>
+      </div>
+
+      <!-- 번역하기 -->
+      <div class="tool" data-panel="translate">
+        <h3><svg class="ic"><use href="#i-globe"/></svg>번역하기</h3>
+        <p class="desc">글을 입력하고 언어를 고르면, 파파고 번역 페이지가 새 창으로 열려요.</p>
+        <textarea id="trText" rows="6" placeholder="번역할 글을 입력하세요.">안녕하세요! 만나서 반가워요.</textarea>
+        <div class="row">
+          <label>바꿀 언어
+            <select id="trLang">
+              <option value="en">영어</option><option value="ja">일본어</option>
+              <option value="zh-CN">중국어</option><option value="es">스페인어</option><option value="fr">프랑스어</option>
+            </select>
+          </label>
+          <button class="btn" id="trGo">번역하러 가기</button>
+        </div>
+      </div>
+
+      <!-- 코드 작성기 -->
+      <div class="tool" data-panel="code">
+        <h3><svg class="ic"><use href="#i-code"/></svg>코드 작성기</h3>
+        <p class="desc">왼쪽에 HTML 코드를 쓰면 오른쪽에 바로 결과가 보여요. 예시를 골라 바꿔 보세요!</p>
+        <div class="row">
+          <label>예시
+            <select id="codeEx">
+              <option value="hello">인사 카드</option><option value="button">눌리는 버튼</option><option value="clock">시계</option>
+            </select>
+          </label>
+          <button class="btn sub" id="codeCopy"><svg class="ic"><use href="#i-copy"/></svg>코드 복사</button>
+        </div>
+        <div class="code-wrap">
+          <textarea id="codeText" spellcheck="false"></textarea>
+          <iframe id="codeView" title="결과 미리보기" sandbox="allow-scripts"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">© 2025 우리의 홈페이지 · Made with GitHub Pages</footer>
+
+  <script src="ai.js"></script>
+</body>
+</html>
