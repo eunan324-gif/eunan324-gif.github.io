@@ -1,0 +1,181 @@
+/* =========================================
+   블로그 페이지 전용 스타일
+   (공통 부분: 메뉴바, 색상 등은 style.css에 있음)
+   ========================================= */
+.ic.fill { fill: currentColor; stroke: none; }
+
+/* ===== 배너 ===== */
+.b-hero {
+  position: relative; height: 450px; overflow: hidden;
+  background:
+    radial-gradient(ellipse 14% 18% at 5% 95%, rgba(255,255,255,.9), transparent 70%),
+    radial-gradient(ellipse 20% 22% at 96% 90%, rgba(255,255,255,.85), transparent 70%),
+    radial-gradient(circle at 45% 25%, rgba(255,255,255,.35), transparent 20%),
+    linear-gradient(180deg, #a9d0f8 0%, #c2defb 60%, #d9ebfd 100%);
+}
+.b-hero-text { position: absolute; left: 55px; top: 180px; z-index: 3; display: flex; gap: 36px; align-items: flex-start; }
+.b-pencil {
+  width: 180px; height: 180px; border-radius: 50%; flex-shrink: 0; display: grid; place-items: center;
+  background: radial-gradient(circle, #fff 0%, #ecf4ff 70%, rgba(236,244,255,.7) 100%); box-shadow: 0 10px 30px rgba(60,110,200,.18);
+}
+.b-pencil img { width: 120px; }
+.b-hero h1 { font-size: 82px; font-weight: 900; color: #1747c6; line-height: 1; letter-spacing: 2px; margin-top: 18px; }
+.b-hero-text p { font-size: 34px; font-weight: 700; color: #1d3a8f; line-height: 1.4; margin-top: 22px; }
+
+.b-note { position: absolute; left: 36%; top: 200px; width: 240px; z-index: 2; animation: bob 5s ease-in-out infinite; }
+@keyframes bob { 50% { transform: translateY(-8px) rotate(-2deg); } }
+.b-star { position: absolute; left: 49%; top: 150px; width: 52px; height: 52px; color: #fff; filter: drop-shadow(2px 3px 0 #2f6fec); transform: rotate(-10deg); z-index: 2; }
+.b-heart { position: absolute; left: 52%; top: 260px; width: 56px; height: 56px; color: #3557d6; transform: rotate(-12deg); z-index: 2; }
+
+.b-hero-img { position: absolute; left: 55.5%; bottom: 0; height: 338px; z-index: 2; }
+.b-music {
+  position: absolute; right: 11%; top: 148px; z-index: 2; width: 76px; height: 76px; border-radius: 50%;
+  background: rgba(255,255,255,.6); display: grid; place-items: center; animation: bob 4s ease-in-out infinite -1s;
+}
+.b-music .ic { width: 42px; height: 42px; color: #2f56d8; stroke-width: 2.6; }
+.b-ghost { position: absolute; right: 3%; top: 250px; width: 190px; z-index: 2; animation: float 4s ease-in-out infinite; }
+@keyframes float { 50% { transform: translateY(-12px) rotate(4deg); } }
+
+.spark { position: absolute; color: #fff; animation: twinkle 3s ease-in-out infinite; }
+.k1 { right: 15%; top: 240px; width: 36px; height: 36px; }
+.k2 { right: 5%; top: 160px; width: 22px; height: 22px; animation-delay: -1s; }
+.k3 { left: 30%; top: 150px; width: 30px; height: 30px; animation-delay: -2s; }
+@keyframes twinkle { 50% { opacity: .5; transform: scale(.8); } }
+
+/* ===== 본문 ===== */
+.b-layout {
+  position: relative; z-index: 4; max-width: 1840px; margin: -18px auto 0; padding: 0 14px 40px;
+  display: grid; grid-template-columns: minmax(0, 1fr) 440px; gap: 20px; align-items: start;
+}
+.b-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.b-card {
+  background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 12px; cursor: pointer; text-align: left;
+  box-shadow: var(--shadow); transition: transform .2s, box-shadow .2s; animation: pop .35s both;
+}
+.b-card:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(40,80,160,.15); }
+@keyframes pop { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; } }
+.b-thumb { aspect-ratio: 12 / 5; border-radius: 12px; background-size: cover; background-position: center; position: relative; overflow: hidden; }
+.b-thumb.none { display: grid; place-items: center; font-size: 56px; }
+.g-공부 { background: linear-gradient(135deg, #cfe0ff, #b8f0e0); }
+.g-일상 { background: linear-gradient(135deg, #ffe3b8, #ffd0dc); }
+.g-여행 { background: linear-gradient(135deg, #b9e3ff, #d4f6c8); }
+.g-기타 { background: linear-gradient(135deg, #e5d8ff, #cfe0ff); }
+.b-thumb .b-chip { position: absolute; left: 10px; top: 10px; }
+.b-card h3 { font-size: 22px; color: #15203b; margin: 14px 6px 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.b-card time { display: block; font-size: 17px; color: #6b7487; margin: 0 6px 6px; }
+.b-card p { font-size: 17px; color: #4a5470; margin: 0 6px 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.b-chip { display: inline-block; background: rgba(255,255,255,.92); color: #2b44a8; font-size: 13px; font-weight: 700; padding: 4px 12px; border-radius: 999px; }
+
+.b-status { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; font-weight: 700; color: var(--navy); }
+.b-status button { color: var(--blue); font-size: 14px; background: #eef4fe; padding: 4px 12px; border-radius: 999px; }
+.b-empty { text-align: center; color: var(--gray); padding: 60px 0; }
+.b-more { display: block; margin: 22px auto 0; padding: 11px 30px; border-radius: 999px; background: #fff; border: 1.5px solid #c5d6f6; color: var(--blue); font-weight: 700; box-shadow: var(--shadow); }
+.b-more:hover { background: #eef4fe; }
+
+/* 사이드바 */
+.b-side { display: flex; flex-direction: column; gap: 16px; }
+.b-box { background: #fff; border: 1px solid var(--line); border-radius: 20px; box-shadow: var(--shadow); padding: 24px 26px; }
+.b-box h2 { font-size: 26px; color: #15203b; margin-bottom: 10px; }
+.b-head { display: flex; justify-content: space-between; align-items: center; }
+.b-head .more { color: var(--blue); font-weight: 700; font-size: 17px; display: flex; align-items: center; gap: 2px; }
+.b-cats { list-style: none; }
+.b-cats button { display: flex; align-items: center; gap: 12px; width: 100%; padding: 9px 6px; border-radius: 10px; font-size: 22px; font-weight: 600; color: #1d3a8f; text-align: left; }
+.b-cats button:hover { background: #f1f5fd; }
+.b-cats button.active { background: #e3edfd; }
+.b-cats .ic { width: 18px; height: 18px; color: #7fb0f0; }
+.b-cats small { font-size: 20px; font-weight: 600; color: #5b74b8; }
+.b-recent { list-style: none; }
+.b-recent li { padding: 10px 4px; border-bottom: 1px solid var(--line); cursor: pointer; }
+.b-recent li:last-child { border-bottom: none; }
+.b-recent strong { display: block; font-size: 16px; color: #1d2c55; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.b-recent li:hover strong { color: var(--blue); }
+.b-recent time { font-size: 13px; color: var(--gray); }
+.b-write { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 15px; border-radius: 16px; background: var(--blue); color: #fff; font-weight: 800; font-size: 18px; box-shadow: 0 8px 18px rgba(47,111,236,.35); }
+.b-write:hover { background: var(--blue-dark); }
+
+/* ===== 창 ===== */
+.b-modal { position: fixed; inset: 0; z-index: 100; background: rgba(15,22,45,.7); display: grid; place-items: center; padding: 20px; overflow-y: auto; }
+.b-modal[hidden] { display: none; }
+.b-modal-box { position: relative; background: #fff; border-radius: 20px; width: min(760px, 100%); overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,.35); }
+.b-close { position: absolute; right: 14px; top: 14px; z-index: 2; width: 40px; height: 40px; border-radius: 50%; background: rgba(255,255,255,.92); display: grid; place-items: center; color: var(--navy); box-shadow: var(--shadow); }
+.b-read-img { aspect-ratio: 12 / 5; background-size: cover; background-position: center; display: grid; place-items: center; font-size: 80px; }
+.b-read-body { padding: 22px 28px 26px; }
+.b-read-body .b-chip { background: #e8f0fe; }
+.b-read-body h2 { font-size: 28px; color: var(--navy); margin: 10px 0 6px; }
+.b-date { display: flex; align-items: center; gap: 6px; color: var(--gray); padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+.b-date .ic { width: 16px; height: 16px; }
+.b-content { padding: 18px 0; line-height: 1.85; color: #2b3445; white-space: pre-wrap; font-size: 17px; }
+.b-read-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; border-top: 1px solid var(--line); padding-top: 14px; }
+.b-nav, .b-copy { display: flex; align-items: center; gap: 4px; color: #3555b8; font-weight: 600; padding: 8px 12px; border-radius: 10px; }
+.b-nav:hover, .b-copy:hover { background: #eef4fe; }
+.b-nav:disabled { color: #c3c9d6; background: none; cursor: default; }
+.b-nav .ic, .b-copy .ic { width: 18px; height: 18px; }
+.b-delete { margin-top: 14px; display: flex; align-items: center; gap: 6px; color: #d04a5f; font-size: 14px; }
+.b-delete .ic { width: 18px; height: 18px; }
+
+.b-form { padding: 26px; display: flex; flex-direction: column; gap: 14px; }
+.b-form h2 { font-size: 22px; color: var(--navy); display: flex; align-items: center; gap: 8px; }
+.b-form label { display: flex; flex-direction: column; gap: 6px; font-weight: 700; color: #2b3445; font-size: 15px; }
+.b-form input, .b-form select, .b-form textarea { font: inherit; font-weight: 400; padding: 10px 14px; border: 1.5px solid #d6deec; border-radius: 10px; outline: none; resize: vertical; }
+.b-form input:focus, .b-form select:focus, .b-form textarea:focus { border-color: var(--blue); }
+.b-form .opt { font-weight: 400; color: var(--gray); font-size: 13px; }
+.b-github {
+  display: flex; align-items: center; justify-content: center; gap: 8px; padding: 13px; border-radius: 12px;
+  background: #1f2328; color: #fff; font-weight: 700; font-size: 16px;
+}
+.b-github:hover { background: #000; }
+.b-github small { font-weight: 500; font-size: 12px; background: rgba(255,255,255,.18); padding: 2px 8px; border-radius: 999px; }
+.b-github .ic { width: 18px; height: 18px; }
+.b-guide { background: #f2f8f3; border: 1px solid #bfe3c6; border-radius: 12px; padding: 14px 16px; font-size: 14px; color: #2b3445; }
+.b-guide .ok { font-weight: 700; color: #1f7a3a; margin-bottom: 6px; }
+.b-guide ol { padding-left: 20px; line-height: 1.8; }
+.b-guide code { background: #fff; border: 1px solid #d6deec; border-radius: 4px; padding: 0 5px; font-size: 13px; }
+.b-gh-link { display: inline-block; margin: 10px 0 6px; background: #1f7a3a; color: #fff; font-weight: 700; padding: 8px 16px; border-radius: 999px; }
+.b-guide summary { cursor: pointer; color: var(--gray); margin-top: 6px; }
+.b-guide pre { margin-top: 6px; background: #1e2433; color: #e6ebf5; padding: 10px; border-radius: 8px; font-size: 12px; white-space: pre-wrap; word-break: break-all; }
+.b-submit.sub { background: #eef4fe; color: var(--blue); }
+.b-submit.sub:hover { background: #dbe8fd; }
+.b-note-text { font-size: 13px; color: var(--gray); }
+.b-submit { background: var(--blue); color: #fff; font-weight: 700; padding: 12px; border-radius: 12px; font-size: 16px; }
+
+/* ===== 반응형 ===== */
+@media (max-width: 1400px) {
+  .b-layout { grid-template-columns: minmax(0, 1fr) 320px; }
+  .b-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .b-note { left: 33%; width: 190px; }
+  .b-hero-img { left: auto; right: 12%; }
+  .b-star, .b-heart { display: none; }
+  .b-cats button { font-size: 19px; }
+  .b-cats small { font-size: 17px; }
+}
+@media (max-width: 1100px) {
+  .b-note, .b-music { display: none; }
+  .b-hero-img { right: 14%; height: 300px; }
+}
+@media (max-width: 960px) {
+  .b-hero { height: 520px; }
+  .b-hero-text { left: 20px; top: 160px; gap: 16px; }
+  .b-pencil { width: 96px; height: 96px; }
+  .b-pencil img { width: 64px; }
+  .b-hero h1 { font-size: 50px; margin-top: 6px; }
+  .b-hero-text p { font-size: 20px; margin-top: 10px; }
+  .b-hero-img { right: 18%; height: 250px; }
+  .b-ghost { width: 110px; top: auto; bottom: 150px; right: 2%; }
+  .k3 { display: none; }
+  .b-layout { grid-template-columns: minmax(0, 1fr); margin-top: 16px; }
+  .b-side { order: -1; }
+  .b-side .b-box:nth-child(2) { display: none; }
+  .b-cats { display: flex; gap: 8px; overflow-x: auto; }
+  .b-cats button { white-space: nowrap; font-size: 16px; background: #f1f5fd; padding: 8px 14px; }
+  .b-cats small { font-size: 15px; }
+  .b-box { padding: 16px 18px; }
+  .b-box h2 { font-size: 20px; }
+  .b-grid { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .b-card h3 { font-size: 19px; }
+  .b-card time, .b-card p { font-size: 15px; }
+  .b-read-body { padding: 18px 18px 22px; }
+  .b-read-foot { flex-wrap: wrap; }
+}
+@media (max-width: 480px) {
+  .b-hero-img { right: 6%; height: 230px; }
+}

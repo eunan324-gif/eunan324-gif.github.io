@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>블로그 | 우리의 홈페이지</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="blog.css">
+</head>
+<body>
+
+  <!-- ===== 아이콘 모음 ===== -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 7h3l2-3h6l2 3h3v13H4z"/><circle cx="12" cy="13" r="4"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 5c3-1 7-1 10 1 3-2 7-2 10-1v14c-3-1-7-1-10 1-3-2-7-2-10-1z"/><path d="M12 6v14"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.5 1 2.5h6c0-1 .2-1.7 1-2.5A6 6 0 0 0 12 3z"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></symbol>
+    <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-8-4.6-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.4 12 20 12 20z"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2c.9 5.2 3.3 7.8 10 10-6.7 2.2-9.1 4.8-10 10-.9-5.2-3.3-7.8-10-10 6.7-2.2 9.1-4.8 10-10z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.8 5.8 6.2.9-4.5 4.4 1.1 6.2L12 17.4l-5.6 2.9 1.1-6.2L3 9.7l6.2-.9z"/></symbol>
+    <symbol id="i-diamond" viewBox="0 0 24 24"><path d="M12 3 19 12 12 21 5 12z"/></symbol>
+    <symbol id="i-pencil" viewBox="0 0 24 24"><path d="M4 20l4-1L19 8l-3-3L5 16z"/><path d="m14 7 3 3"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol>
+  </svg>
+
+  <!-- ===== 상단 메뉴바 ===== -->
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">B</span>
+        <span class="logo-text">홈페이지</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="index.html"><svg class="ic"><use href="#i-home"/></svg>홈</a>
+        <a href="photo.html"><svg class="ic"><use href="#i-camera"/></svg>사진</a>
+        <a href="review.html"><svg class="ic"><use href="#i-book"/></svg>감상문</a>
+        <a href="ai.html"><svg class="ic"><use href="#i-bulb"/></svg>인공지능</a>
+        <a href="blog.html" class="active"><svg class="ic"><use href="#i-globe"/></svg>블로그</a>
+        <a href="music.html"><svg class="ic"><use href="#i-music"/></svg>음악</a>
+      </nav>
+      <div class="header-right">
+        <form class="search" id="searchForm">
+          <input type="text" id="searchInput" placeholder="블로그 글 검색">
+          <button type="submit" aria-label="검색"><svg class="ic"><use href="#i-search"/></svg></button>
+        </form>
+        <a href="#" class="user-btn" aria-label="내 정보"><svg class="ic"><use href="#i-user"/></svg></a>
+        <button class="menu-btn" id="menuBtn" aria-label="메뉴 열기"><svg class="ic"><use href="#i-menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== 블로그 배너 ===== -->
+  <section class="b-hero">
+    <svg class="ic fill spark k1"><use href="#i-spark"/></svg>
+    <svg class="ic fill spark k2"><use href="#i-spark"/></svg>
+    <svg class="ic fill spark k3"><use href="#i-spark"/></svg>
+
+    <div class="b-hero-text">
+      <span class="b-pencil"><img src="images/blog-pencil.png" alt=""></span>
+      <div>
+        <h1>블로그</h1>
+        <p>일상과 생각을<br>공유해요!</p>
+      </div>
+    </div>
+
+    <img class="b-note" src="images/blog-note.png" alt="">
+    <svg class="ic fill b-star"><use href="#i-star"/></svg>
+    <svg class="ic fill b-heart"><use href="#i-heart"/></svg>
+    <img class="b-hero-img" src="images/blog-hero.png" alt="고양이를 안고 웃는 캐릭터">
+    <span class="b-music"><svg class="ic"><use href="#i-music"/></svg></span>
+    <img class="b-ghost" src="images/blog-ghost.png" alt="">
+  </section>
+
+  <!-- ===== 본문 ===== -->
+  <main class="b-layout">
+    <section class="b-posts">
+      <div class="b-status" id="status" hidden></div>
+      <div class="b-grid" id="grid"></div>
+      <p class="b-empty" id="empty" hidden>찾는 글이 없어요.</p>
+      <button class="b-more" id="moreBtn" hidden></button>
+    </section>
+
+    <aside class="b-side">
+      <div class="b-box">
+        <div class="b-head">
+          <h2>카테고리</h2>
+          <button class="more" id="allBtn">전체 보기 <svg class="ic"><use href="#i-right"/></svg></button>
+        </div>
+        <ul class="b-cats" id="cats"></ul>
+      </div>
+
+      <div class="b-box">
+        <h2>최근 글</h2>
+        <ul class="b-recent" id="recent"></ul>
+      </div>
+
+      <button class="b-write" id="writeBtn"><svg class="ic"><use href="#i-pencil"/></svg>새 글 쓰기</button>
+    </aside>
+  </main>
+
+  <!-- ===== 글 읽기 창 ===== -->
+  <div class="b-modal" id="readModal" hidden>
+    <article class="b-modal-box">
+      <button class="b-close" data-close aria-label="닫기"><svg class="ic"><use href="#i-close"/></svg></button>
+      <div class="b-read-img" id="rImg"></div>
+      <div class="b-read-body">
+        <span class="b-chip" id="rCat"></span>
+        <h2 id="rTitle"></h2>
+        <p class="b-date"><svg class="ic"><use href="#i-cal"/></svg><span id="rDate"></span></p>
+        <div class="b-content" id="rContent"></div>
+        <div class="b-read-foot">
+          <button class="b-nav" id="rPrev"><svg class="ic"><use href="#i-left"/></svg>이전 글</button>
+          <button class="b-copy" id="rCopy"><svg class="ic"><use href="#i-link"/></svg>글 주소 복사</button>
+          <button class="b-nav" id="rNext">다음 글<svg class="ic"><use href="#i-right"/></svg></button>
+        </div>
+        <button class="b-delete" id="rDelete" hidden><svg class="ic"><use href="#i-trash"/></svg>이 글 지우기</button>
+      </div>
+    </article>
+  </div>
+
+  <!-- ===== 글쓰기 창 ===== -->
+  <div class="b-modal" id="writeModal" hidden>
+    <form class="b-modal-box b-form" id="writeForm">
+      <button type="button" class="b-close" data-close aria-label="닫기"><svg class="ic"><use href="#i-close"/></svg></button>
+      <h2><svg class="ic"><use href="#i-pencil"/></svg>새 글 쓰기</h2>
+      <label>카테고리
+        <select name="cat"><option>일상</option><option>여행</option><option>공부</option><option>기타</option></select>
+      </label>
+      <label>제목<input name="title" required maxlength="40" placeholder="예) 오늘 있었던 일"></label>
+      <label>한 줄 요약<input name="sub" maxlength="40" placeholder="예) 기분 좋은 하루였어요!"></label>
+      <label>내용<textarea name="content" rows="8" required placeholder="자유롭게 적어 보세요."></textarea></label>
+      <label>사진 파일 이름 <span class="opt">(선택)</span>
+        <input name="img" placeholder="예) my-photo.jpg  ← images 폴더에 올린 사진 이름" pattern=".+\.(jpg|jpeg|png|gif|webp|JPG|JPEG|PNG)">
+      </label>
+
+      <!-- 모두에게 보이게 올리기 -->
+      <button type="button" class="b-github" id="ghCopy">
+        <svg class="ic"><use href="#i-copy"/></svg>GitHub에 올릴 코드 복사 <small>모두에게 보이게</small>
+      </button>
+      <div class="b-guide" id="ghGuide" hidden>
+        <p class="ok">✅ 코드를 복사했어요! 이제 GitHub에 붙여 넣으면 돼요.</p>
+        <ol>
+          <li>아래 버튼을 눌러 GitHub의 <b>blog.js 편집 화면</b>을 엽니다.</li>
+          <li><code>const basePosts = [</code> 줄 <b>바로 아래</b>를 클릭하고 <b>Ctrl + V</b>로 붙여 넣어요.</li>
+          <li>초록색 <b>Commit changes…</b> → 한 번 더 <b>Commit changes</b>를 눌러요.</li>
+          <li>사진을 적었다면 그 사진을 <b>images 폴더</b>에도 꼭 올려 주세요.</li>
+          <li>1~3분 뒤 블로그를 새로고침(Ctrl + F5)하면 새 글이 보여요!</li>
+        </ol>
+        <a class="b-gh-link" href="https://github.com/eunan324-gif/eunan324-gif.github.io/edit/main/blog.js" target="_blank" rel="noopener">GitHub에서 blog.js 열기 ↗</a>
+        <details><summary>복사된 코드 보기</summary><pre id="ghCode"></pre></details>
+      </div>
+
+      <!-- 이 브라우저에만 저장 -->
+      <button type="submit" class="b-submit sub">이 브라우저에만 저장하기</button>
+      <p class="b-note-text">※ "이 브라우저에만 저장하기"로 쓴 글은 이 컴퓨터에서만 보이고, 다른 사람에게는 보이지 않아요.</p>
+    </form>
+  </div>
+
+  <footer class="footer">© 2025 우리의 홈페이지 · Made with GitHub Pages</footer>
+
+  <script src="blog.js"></script>
+</body>
+</html>

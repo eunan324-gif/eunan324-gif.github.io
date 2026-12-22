@@ -25,6 +25,7 @@ body {
 }
 
 a { color: inherit; text-decoration: none; }
+[hidden] { display: none !important; }   /* 숨김 표시가 다른 스타일에 덮이지 않게 */
 button { font: inherit; border: none; background: none; cursor: pointer; }
 
 /* 아이콘 공통 */
