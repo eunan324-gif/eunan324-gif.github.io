@@ -7,11 +7,11 @@
 // src가 비어 있으면 진행 바만 움직이는 "연습 모드"로 동작합니다.
 // ※ 직접 만들었거나 사용 허락을 받은 음악 파일만 올려 주세요.
 const tracks = [
-  { title: "너와 걷는 밤",     artist: "플레이리스트 소녀",        cover: "images/music-album.jpg", duration: 204, src: "" },
+  { title: "너와 걷는 밤",     artist: "플레이리스트 소녀",        cover: "music-album.jpg", duration: 204, src: "" },
   { title: "사랑은 늘 도망가", artist: "임영웅",                   cover: "",  thumb: "g1", duration: 210, src: "" },
   { title: "APT.",            artist: "로제 (ROSÉ), Bruno Mars", cover: "",  thumb: "g2", duration: 170, src: "" },
-  { title: "봄이 오는 소리",   artist: "플레이리스트 소녀",        cover: "images/playlist1.jpg", duration: 186, src: "" },
-  { title: "포근한 오후",      artist: "힐링 타임",               cover: "images/playlist3.jpg", duration: 228, src: "" },
+  { title: "봄이 오는 소리",   artist: "플레이리스트 소녀",        cover: "playlist1.jpg", duration: 186, src: "" },
+  { title: "포근한 오후",      artist: "힐링 타임",               cover: "playlist3.jpg", duration: 228, src: "" },
 ];
 
 // 인기 차트 순서 (tracks 번호)
@@ -60,7 +60,7 @@ function updateUI() {
   const tr = tracks[current];
   $("pTitle").textContent = tr.title;
   $("pArtist").textContent = tr.artist;
-  $("pCover").src = tr.cover || "images/music-album.jpg";
+  $("pCover").src = tr.cover || "music-album.jpg";
   player.classList.toggle("playing", playing);
   $("pBadge").lastChild.textContent = playing ? "지금 재생 중" : "일시 정지";
   playBtn.innerHTML = `<svg class="ic fill"><use href="#i-${playing ? "pause" : "play"}"/></svg>`;

@@ -7,21 +7,21 @@ const $ = (id) => document.getElementById(id);
 // 새 글을 모두에게 보이게 하려면 아래 형식대로 한 덩어리를 추가하고 GitHub에 올리세요.
 // img를 비워 두면("") 카테고리 색과 그림 이모지가 대신 나와요.
 const basePosts = [
-  { id: "b1", cat: "일상", title: "오늘도 맑은 하루 ☀️", sub: "날씨가 정말 좋네요!", date: "2025.06.12", img: "images/blog1.jpg",
+  { id: "b1", cat: "일상", title: "오늘도 맑은 하루 ☀️", sub: "날씨가 정말 좋네요!", date: "2025.06.12", img: "blog1.jpg",
     content: "아침에 창문을 열었더니 하늘이 정말 파랬어요.\n\n오랜만에 공원까지 걸어갔는데, 바람도 시원하고 풀 냄새도 좋았어요. 이런 날은 괜히 기분이 좋아져요.\n\n내일도 오늘처럼 맑았으면 좋겠어요!" },
-  { id: "b2", cat: "여행", title: "벚꽃과 함께한 하루", sub: "벚꽃이 정말 예뻤어요 :)", date: "2025.05.28", img: "images/blog2.jpg",
+  { id: "b2", cat: "여행", title: "벚꽃과 함께한 하루", sub: "벚꽃이 정말 예뻤어요 :)", date: "2025.05.28", img: "blog2.jpg",
     content: "벚꽃 길을 따라 천천히 걸었어요.\n\n바람이 불 때마다 꽃잎이 눈처럼 떨어져서 사진을 엄청 많이 찍었답니다. 사진 페이지에도 몇 장 올려 둘게요!" },
-  { id: "b3", cat: "일상", title: "취미는 게임과 커피", sub: "오늘도 힐링타임~", date: "2025.05.20", img: "images/blog3.jpg",
+  { id: "b3", cat: "일상", title: "취미는 게임과 커피", sub: "오늘도 힐링타임~", date: "2025.05.20", img: "blog3.jpg",
     content: "할 일을 다 끝내고 따뜻한 커피 한 잔과 함께 게임을 했어요.\n\n요즘 가장 좋아하는 시간이에요. 여러분의 힐링 방법은 무엇인가요?" },
   { id: "b4", cat: "공부", title: "HTML로 홈페이지 만들기", sub: "처음으로 웹사이트를 만들어 봤어요", date: "2025.05.15", img: "",
     content: "HTML은 웹페이지의 뼈대, CSS는 옷, JavaScript는 움직임을 담당한다는 걸 배웠어요.\n\n처음에는 어려웠지만 화면에 내가 만든 글자가 나오니까 정말 신기했어요!" },
-  { id: "b5", cat: "여행", title: "바닷가 노을 산책", sub: "하늘이 주황색으로 물들었어요", date: "2025.05.10", img: "images/photo3.jpg",
+  { id: "b5", cat: "여행", title: "바닷가 노을 산책", sub: "하늘이 주황색으로 물들었어요", date: "2025.05.10", img: "photo3.jpg",
     content: "해가 질 때쯤 바닷가를 걸었어요.\n\n파도 소리를 들으면서 노을을 보니까 마음이 차분해졌어요." },
   { id: "b6", cat: "공부", title: "시험 공부 계획 세우기", sub: "하루에 조금씩, 꾸준히!", date: "2025.05.02", img: "",
     content: "이번 시험은 미리 계획을 세워서 공부해 보기로 했어요.\n\n1. 과목별로 공부할 범위 정리하기\n2. 하루에 할 양 나누기\n3. 주말에는 복습하기\n\n꼭 지켜 볼게요!" },
-  { id: "b7", cat: "기타", title: "우리 집 고양이 이야기", sub: "오늘도 낮잠 중이에요", date: "2025.04.27", img: "images/photo5.jpg",
+  { id: "b7", cat: "기타", title: "우리 집 고양이 이야기", sub: "오늘도 낮잠 중이에요", date: "2025.04.27", img: "photo5.jpg",
     content: "햇살 잘 드는 자리를 귀신같이 찾아서 낮잠을 자요.\n\n자는 모습이 너무 귀여워서 한참 동안 구경했어요." },
-  { id: "b8", cat: "기타", title: "밤에 듣는 노래", sub: "잔잔한 노래가 좋아요", date: "2025.04.20", img: "images/playlist2.jpg",
+  { id: "b8", cat: "기타", title: "밤에 듣는 노래", sub: "잔잔한 노래가 좋아요", date: "2025.04.20", img: "playlist2.jpg",
     content: "잠들기 전에 듣는 노래 목록을 만들어 봤어요.\n\n음악 페이지의 '감성 밤 플레이리스트'도 들어 보세요!" },
   { id: "b9", cat: "공부", title: "GitHub 처음 써 본 날", sub: "내 홈페이지가 인터넷에!", date: "2025.04.12", img: "",
     content: "저장소를 만들고 파일을 올렸더니, 정말로 내 주소로 홈페이지가 열렸어요!\n\n앞으로 이 블로그에 배운 것들을 차곡차곡 기록할 거예요." },
@@ -188,7 +188,7 @@ $("writeBtn").addEventListener("click", () => {
 $("writeForm").addEventListener("submit", (e) => {
   e.preventDefault();
   const f = e.target;
-  const img = f.img.value.trim() ? "images/" + f.img.value.trim().split(/[\\/]/).pop() : "";
+  const img = f.img.value.trim() ? "" + f.img.value.trim().split(/[\\/]/).pop() : "";
   myPosts.unshift({ id: "my" + Date.now(), mine: true, cat: f.cat.value, title: f.title.value.trim(), sub: f.sub.value.trim(), content: f.content.value.trim(), date: today(), img });
   save("blog-my-posts", myPosts);
   closeModals();
@@ -210,7 +210,7 @@ function today() {
 }
 function makeCode(f) {
   const s = (v) => JSON.stringify(v);   // 따옴표, 줄바꿈을 자동으로 안전하게 바꿔 줌
-  const img = f.img.value.trim() ? "images/" + f.img.value.trim().split(/[\\/]/).pop() : "";
+  const img = f.img.value.trim() ? "" + f.img.value.trim().split(/[\\/]/).pop() : "";
   return `  { id: ${s(nextId())}, cat: ${s(f.cat.value)}, title: ${s(f.title.value.trim())}, sub: ${s(f.sub.value.trim())}, date: ${s(today())}, img: ${s(img)},\n` +
          `    content: ${s(f.content.value.trim())} },\n`;
 }

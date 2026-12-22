@@ -8,39 +8,39 @@
 const basePosts = [
   {
     id: "p1", cat: "영화", title: "너의 이름은, 그리고 남겨진 것들", sub: "다시 봐도 눈물나는 명작...!",
-    img: "images/review1.jpg", date: "2025.06.12", likes: 142, pick: true,
+    img: "review1.jpg", date: "2025.06.12", likes: 142, pick: true,
     content: "오랜만에 다시 봤는데, 처음 봤을 때와는 또 다른 장면에서 마음이 움직였어요.\n\n하늘과 노을을 그린 장면들이 정말 아름다웠고, 서로를 잊지 않으려는 두 사람의 마음이 오래 남았어요.",
   },
   {
     id: "p2", cat: "도서", title: "오늘도 책과 함께", sub: "가장 기억에 남는 문장들",
-    img: "images/review2.jpg", date: "2025.06.10", likes: 128, pick: true,
+    img: "review2.jpg", date: "2025.06.10", likes: 128, pick: true,
     content: "창가에 앉아 따뜻한 차를 마시며 책을 읽었어요.\n\n이번 달에 읽은 책들 중에서 마음에 남은 문장들을 공책에 옮겨 적어 보았습니다.",
   },
   {
     id: "p3", cat: "여행", title: "제주도 여행 후기!", sub: "푸른 바다와 함께한 하루",
-    img: "images/review3.jpg", date: "2025.06.08", likes: 110, pick: false,
+    img: "review3.jpg", date: "2025.06.08", likes: 110, pick: false,
     content: "바다 색이 정말 믿기지 않을 만큼 파랬어요.\n\n해안 도로를 따라 걷다가 작은 카페에서 쉬었던 시간이 가장 좋았습니다.",
   },
   {
     id: "p4", cat: "애니메이션", title: "스파이 패밀리 감상 후기", sub: "가족이란 무엇일까?",
-    img: "images/review4.jpg", date: "2025.06.05", likes: 95, pick: false,
+    img: "review4.jpg", date: "2025.06.05", likes: 95, pick: false,
     content: "웃기면서도 따뜻한 이야기였어요.\n\n진짜 가족이 아니었던 세 사람이 점점 서로를 아끼게 되는 모습이 인상 깊었습니다.",
   },
   {
     id: "p5", cat: "음악", title: "비 오는 밤의 플레이리스트", sub: "잔잔한 노래가 주는 위로",
-    img: "images/playlist2.jpg", date: "2025.05.30", likes: 88, pick: true,
+    img: "playlist2.jpg", date: "2025.05.30", likes: 88, pick: true,
     content: "비 오는 밤에 창밖을 보며 들었던 노래들을 모아 봤어요.\n\n가사 하나하나가 오늘따라 더 마음에 와닿았습니다.",
   },
   {
     id: "p6", cat: "전시회·공연", title: "빛으로 가득한 전시회", sub: "도시의 밤을 닮은 작품들",
-    img: "images/photo4.jpg", date: "2025.05.24", likes: 64, pick: false,
+    img: "photo4.jpg", date: "2025.05.24", likes: 64, pick: false,
     content: "어두운 전시실 안을 빛으로 채운 작품들이 정말 신기했어요.\n\n사진으로는 다 담기지 않아서, 꼭 직접 가서 보길 추천해요!",
   },
 ];
 
 // 카테고리별 아이콘과 기본 그림 (내가 쓴 글에 사용)
 const catIcon = { "영화": "film", "애니메이션": "tv", "도서": "book", "음악": "music", "전시회·공연": "ticket", "여행": "plane", "일상·기타": "daily" };
-const catImg = { "영화": "images/review1.jpg", "애니메이션": "images/review4.jpg", "도서": "images/review2.jpg", "음악": "images/playlist2.jpg", "전시회·공연": "images/photo4.jpg", "여행": "images/review3.jpg", "일상·기타": "images/photo1.jpg" };
+const catImg = { "영화": "review1.jpg", "애니메이션": "review4.jpg", "도서": "review2.jpg", "음악": "playlist2.jpg", "전시회·공연": "photo4.jpg", "여행": "review3.jpg", "일상·기타": "photo1.jpg" };
 
 const AUTHOR = "은안이";
 
@@ -91,7 +91,7 @@ function drawCards() {
         <h3>${esc(p.title)}</h3>
         <p class="r-sub">${esc(p.sub || "")}</p>
         <div class="r-meta">
-          <img class="r-avatar" src="images/review-mascot.png" alt="">
+          <img class="r-avatar" src="review-mascot.png" alt="">
           <span>${AUTHOR}</span><span class="bar"></span><span>${p.date}</span>
           ${heart(p)}
         </div>

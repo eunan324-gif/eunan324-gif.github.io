@@ -62,7 +62,7 @@ function addMsg(html, who) {
   const box = $("msgs");
   const div = document.createElement("div");
   div.className = "msg " + who;
-  div.innerHTML = (who.startsWith("bot") ? '<img src="images/ai-robot.png" alt="">' : "") + `<p>${html}</p>`;
+  div.innerHTML = (who.startsWith("bot") ? '<img src="ai-robot.png" alt="">' : "") + `<p>${html}</p>`;
   box.appendChild(div);
   box.scrollTop = box.scrollHeight;
   return div;

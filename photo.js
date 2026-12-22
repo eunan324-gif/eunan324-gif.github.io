@@ -4,13 +4,13 @@
 
 // ----- 앨범 목록 -----
 // 새 앨범을 추가하려면 아래 형식대로 한 줄을 더 쓰고,
-// 사진 파일을 images 폴더에 올리면 됩니다.
+// 사진 파일을 GitHub에 함께 올리면 됩니다.
 const albums = [
-  { title: "파란 하늘 산책",     cat: "일상", img: "images/photo1.jpg", count: 24, date: "2025.06.12", desc: "구름이 예뻤던 날, 동네 길을 걸으며 찍었어요." },
-  { title: "벚꽃 아래에서",      cat: "여행", img: "images/photo2.jpg", count: 32, date: "2025.04.05", desc: "봄 여행에서 만난 벚꽃길이에요." },
-  { title: "바다 위 노을",       cat: "풍경", img: "images/photo3.jpg", count: 18, date: "2025.05.20", desc: "해가 지는 바다는 언제 봐도 좋아요." },
-  { title: "반짝이는 도시의 밤", cat: "여행", img: "images/photo4.jpg", count: 27, date: "2025.05.02", desc: "강 건너편에서 바라본 야경이에요." },
-  { title: "낮잠 자는 고양이",   cat: "동물", img: "images/photo5.jpg", count: 15, date: "2025.06.01", desc: "햇살 아래에서 꿀잠 자는 모습!" },
+  { title: "파란 하늘 산책",     cat: "일상", img: "photo1.jpg", count: 24, date: "2025.06.12", desc: "구름이 예뻤던 날, 동네 길을 걸으며 찍었어요." },
+  { title: "벚꽃 아래에서",      cat: "여행", img: "photo2.jpg", count: 32, date: "2025.04.05", desc: "봄 여행에서 만난 벚꽃길이에요." },
+  { title: "바다 위 노을",       cat: "풍경", img: "photo3.jpg", count: 18, date: "2025.05.20", desc: "해가 지는 바다는 언제 봐도 좋아요." },
+  { title: "반짝이는 도시의 밤", cat: "여행", img: "photo4.jpg", count: 27, date: "2025.05.02", desc: "강 건너편에서 바라본 야경이에요." },
+  { title: "낮잠 자는 고양이",   cat: "동물", img: "photo5.jpg", count: 15, date: "2025.06.01", desc: "햇살 아래에서 꿀잠 자는 모습!" },
 ];
 
 const grid = document.getElementById("grid");
