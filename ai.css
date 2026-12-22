@@ -162,3 +162,11 @@
   .a-hero-img { right: 8%; height: 230px; }
   .a-bot { width: 96px; }
 }
+
+/* 중간 너비(노트북 창을 줄였을 때): 캐릭터가 제목 글자를 가리지 않게 */
+@media (max-width: 1400px) and (min-width: 961px) {
+  .a-hero-img { left: auto; right: 0; max-width: calc(100% - 650px); object-fit: contain; object-position: right bottom; }
+  .a-hero-img { -webkit-mask-image: none; mask-image: none; }
+  .a-bot { width: 150px; right: 1%; top: 120px; }
+  .a-bubble, .a-spark, .glass, .cube { display: none; }
+}

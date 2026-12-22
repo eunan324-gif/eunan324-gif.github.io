@@ -253,3 +253,10 @@
   .m-banner { min-height: 230px; }
   .m-banner p { left: 24px; top: 28px; font-size: 26px; }
 }
+
+/* 중간 너비(노트북 창을 줄였을 때): 캐릭터가 제목 글자를 가리지 않게 */
+@media (max-width: 1400px) and (min-width: 961px) {
+  .m-hero-img { left: auto; right: 0; max-width: calc(100% - 650px); object-fit: contain; object-position: right bottom; }
+  .m-hero-img { height: 94%; }
+  .m-bubble, .n1, .n4 { display: none; }
+}

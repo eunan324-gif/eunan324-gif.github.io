@@ -179,3 +179,10 @@
 @media (max-width: 480px) {
   .b-hero-img { right: 6%; height: 230px; }
 }
+
+/* 중간 너비(노트북 창을 줄였을 때): 캐릭터가 제목 글자를 가리지 않게 */
+@media (max-width: 1400px) and (min-width: 961px) {
+  .b-hero-img { left: auto; right: 0; max-width: calc(100% - 650px); object-fit: contain; object-position: right bottom; }
+  .b-note, .b-star, .b-heart, .b-music, .k3 { display: none; }
+  .b-ghost { width: 140px; right: 1%; top: 170px; }
+}

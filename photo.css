@@ -134,3 +134,9 @@
   .p-grid { grid-template-columns: 1fr 1fr; }
   .p-card h3 { font-size: 15px; }
 }
+
+/* 중간 너비(노트북 창을 줄였을 때): 캐릭터가 제목 글자를 가리지 않게 */
+@media (max-width: 1400px) and (min-width: 961px) {
+  .p-hero-img { left: auto; right: 0; max-width: calc(100% - 650px); object-fit: contain; object-position: right bottom; }
+  .p-polaroids, .k1, .k2, .k3 { display: none; }
+}
