@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>음악 | 우리의 홈페이지</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gaegu:wght@700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="music.css">
+</head>
+<body>
+
+  <!-- ===== 아이콘 모음 ===== -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 7h3l2-3h6l2 3h3v13H4z"/><circle cx="12" cy="13" r="4"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 5c3-1 7-1 10 1 3-2 7-2 10-1v14c-3-1-7-1-10 1-3-2-7-2-10-1z"/><path d="M12 6v14"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.5 1 2.5h6c0-1 .2-1.7 1-2.5A6 6 0 0 0 12 3z"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></symbol>
+    <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-headphones" viewBox="0 0 24 24"><path d="M4 16v-4a8 8 0 0 1 16 0v4"/><rect x="3" y="14" width="5" height="7" rx="2"/><rect x="16" y="14" width="5" height="7" rx="2"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.8 5.8 6.2.9-4.5 4.4 1.1 6.2L12 17.4l-5.6 2.9 1.1-6.2L3 9.7l6.2-.9z"/></symbol>
+    <symbol id="i-crown" viewBox="0 0 24 24"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-8-4.6-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.4 12 20 12 20z"/></symbol>
+    <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol>
+    <symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="m3 8 2-4 16 0-2 4M9 4 7 8M15 4l-2 4"/></symbol>
+    <symbol id="i-clef" viewBox="0 0 24 24"><path d="M12 22c-2 0-3-1-3-2.5S10 17 11.5 17 14 18 14 19.5V6c0-2 1-3 2-3s1.5 1 1 3c-.6 2.5-6 5-6 9a4 4 0 0 0 8 0c0-2-1.5-3.5-3.5-3.5"/></symbol>
+    <symbol id="i-sax" viewBox="0 0 24 24"><path d="M15 3h3M16.5 3v9a6 6 0 0 1-6 6H9a4 4 0 0 1-4-4v-1h4v1a1 1 0 0 0 1 1h.5a2 2 0 0 0 2-2V3"/></symbol>
+    <symbol id="i-dots" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l12.5-7.5z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><rect x="6" y="4.5" width="4" height="15" rx="1.2"/><rect x="14" y="4.5" width="4" height="15" rx="1.2"/></symbol>
+    <symbol id="i-prev" viewBox="0 0 24 24"><path d="M18 5v14L8 12z"/><rect x="5" y="5" width="2.6" height="14" rx="1"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="M6 5v14l10-7z"/><rect x="16.4" y="5" width="2.6" height="14" rx="1"/></symbol>
+    <symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M3 7h3c5 0 7 10 12 10h3M3 17h3c2 0 3.4-1.4 4.6-3.2M13.4 10.2C14.6 8.4 16 7 18 7h3M18 4l3 3-3 3M18 14l3 3-3 3"/></symbol>
+    <symbol id="i-repeat" viewBox="0 0 24 24"><path d="M4 11V9a3 3 0 0 1 3-3h13M17 3l3 3-3 3M20 13v2a3 3 0 0 1-3 3H4M7 21l-3-3 3-3"/></symbol>
+    <symbol id="i-listadd" viewBox="0 0 24 24"><path d="M3 6h12M3 11h12M3 16h8M18 13v6M15 16h6"/></symbol>
+    <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4M12 14v4M8 21h8M9 18h6"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M10 3c.7 4 2.6 6 6.5 6.8C12.6 10.6 10.7 12.6 10 17c-.7-4.4-2.6-6.4-6.5-7.2C7.4 9 9.3 7 10 3zM18 14c.3 1.8 1.2 2.7 3 3-1.8.4-2.7 1.3-3 3.2-.3-1.9-1.2-2.8-3-3.2 1.8-.3 2.7-1.2 3-3z"/></symbol>
+  </svg>
+
+  <!-- ===== 상단 메뉴바 ===== -->
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">B</span>
+        <span class="logo-text">홈페이지</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="index.html"><svg class="ic"><use href="#i-home"/></svg>홈</a>
+        <a href="photo.html"><svg class="ic"><use href="#i-camera"/></svg>사진</a>
+        <a href="review.html"><svg class="ic"><use href="#i-book"/></svg>감상문</a>
+        <a href="ai.html"><svg class="ic"><use href="#i-bulb"/></svg>인공지능</a>
+        <a href="blog.html"><svg class="ic"><use href="#i-globe"/></svg>블로그</a>
+        <a href="music.html" class="active"><svg class="ic"><use href="#i-music"/></svg>음악</a>
+      </nav>
+      <div class="header-right">
+        <form class="search" onsubmit="return false">
+          <input type="text" placeholder="검색해보세요!">
+          <button type="submit" aria-label="검색"><svg class="ic"><use href="#i-search"/></svg></button>
+        </form>
+        <a href="#" class="user-btn" aria-label="내 정보"><svg class="ic"><use href="#i-user"/></svg></a>
+        <button class="menu-btn" id="menuBtn" aria-label="메뉴 열기"><svg class="ic"><use href="#i-menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== 음악 배너 ===== -->
+  <section class="m-hero">
+    <!-- 떠다니는 음표 장식 -->
+    <svg class="ic note n1"><use href="#i-music"/></svg>
+    <svg class="ic note n2"><use href="#i-music"/></svg>
+    <svg class="ic note n3"><use href="#i-music"/></svg>
+    <svg class="ic note n4"><use href="#i-music"/></svg>
+    <svg class="ic note n5"><use href="#i-music"/></svg>
+
+    <div class="m-hero-text">
+      <p class="m-hero-sub">언제 어디서나, 좋아하는 음악과 함께! ♪</p>
+      <div class="m-hero-title">
+        <span class="m-hero-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        <div>
+          <h1>음악</h1>
+          <p>다양한 음악을 듣고,<br>나만의 플레이리스트를 만들어보세요!</p>
+        </div>
+      </div>
+    </div>
+
+    <img class="m-hero-img" src="images/music-hero.png" alt="헤드폰을 쓴 캐릭터">
+    <div class="m-bubble">좋은 음악과<br>행복한 시간! ♡</div>
+  </section>
+
+  <!-- ===== 본문 ===== -->
+  <main class="m-layout">
+
+    <!-- 카테고리 -->
+    <aside class="m-box m-side">
+      <h2><svg class="ic"><use href="#i-headphones"/></svg>카테고리</h2>
+      <ul class="m-cats" id="cats">
+        <li><button class="active"><svg class="ic"><use href="#i-music"/></svg>전체 음악<svg class="ic chev"><use href="#i-right"/></svg></button></li>
+        <li><button><svg class="ic"><use href="#i-star"/></svg>최신 음악</button></li>
+        <li><button><svg class="ic"><use href="#i-crown"/></svg>인기 차트</button></li>
+        <li><button><svg class="ic"><use href="#i-heart"/></svg>발라드</button></li>
+        <li><button><svg class="ic"><use href="#i-zap"/></svg>댄스 / EDM</button></li>
+        <li><button><svg class="ic"><use href="#i-mic"/></svg>힙합 / 랩</button></li>
+        <li><button><svg class="ic"><use href="#i-film"/></svg>OST</button></li>
+        <li><button><svg class="ic"><use href="#i-clef"/></svg>클래식</button></li>
+        <li><button><svg class="ic"><use href="#i-sax"/></svg>재즈</button></li>
+        <li><button><svg class="ic"><use href="#i-dots"/></svg>기타</button></li>
+      </ul>
+    </aside>
+
+    <!-- 플레이어 -->
+    <section class="m-box m-player" id="player">
+      <div class="m-cover-wrap">
+        <div class="m-vinyl"></div>
+        <img class="m-cover" id="pCover" src="images/music-album.jpg" alt="앨범 표지">
+      </div>
+
+      <div class="m-info">
+        <div class="m-info-top">
+          <span class="m-badge" id="pBadge"><i></i>지금 재생 중</span>
+          <div class="m-tools">
+            <button id="pLike" aria-label="좋아요"><svg class="ic"><use href="#i-heart"/></svg></button>
+            <button id="pAdd" aria-label="재생목록에 추가"><svg class="ic"><use href="#i-listadd"/></svg></button>
+          </div>
+        </div>
+        <h3 id="pTitle">너와 걷는 밤</h3>
+        <p class="m-artist" id="pArtist">플레이리스트 소녀</p>
+
+        <div class="m-eq" aria-hidden="true">
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+        </div>
+
+        <input type="range" class="m-progress" id="pBar" min="0" max="204" value="42" aria-label="재생 위치">
+        <div class="m-times"><span id="pNow">00:42</span><span id="pTotal">03:24</span></div>
+
+        <div class="m-controls">
+          <button id="pShuffle" aria-label="무작위 재생"><svg class="ic"><use href="#i-shuffle"/></svg></button>
+          <button id="pPrev" aria-label="이전 곡"><svg class="ic fill"><use href="#i-prev"/></svg></button>
+          <button id="pPlay" class="m-play-btn" aria-label="재생/일시정지"><svg class="ic fill"><use href="#i-pause"/></svg></button>
+          <button id="pNext" aria-label="다음 곡"><svg class="ic fill"><use href="#i-next"/></svg></button>
+          <button id="pRepeat" aria-label="반복 재생"><svg class="ic"><use href="#i-repeat"/></svg></button>
+        </div>
+      </div>
+      <audio id="audio"></audio>
+    </section>
+
+    <!-- 추천 플레이리스트 -->
+    <section class="m-box m-lists">
+      <div class="m-head">
+        <h2><svg class="ic fill blue"><use href="#i-star"/></svg>추천 플레이리스트</h2>
+        <a href="#" class="more">더보기 <svg class="ic"><use href="#i-right"/></svg></a>
+      </div>
+      <ul class="m-pl">
+        <li>
+          <img src="images/playlist1.jpg" alt="">
+          <div><strong>봄이 오는 소리</strong><small>설레는 봄을 위한<br>플레이리스트 🌸</small></div>
+          <button class="m-round" data-track="3" aria-label="재생"><svg class="ic fill"><use href="#i-play"/></svg></button>
+        </li>
+        <li>
+          <img src="images/playlist2.jpg" alt="">
+          <div><strong>감성 밤 플레이리스트</strong><small>하루의 끝, 감성 한 스푼</small></div>
+          <button class="m-round" data-track="2" aria-label="재생"><svg class="ic fill"><use href="#i-play"/></svg></button>
+        </li>
+        <li>
+          <img src="images/playlist3.jpg" alt="">
+          <div><strong>힐링 타임</strong><small>지친 하루를 위한<br>포근한 음악 ♡</small></div>
+          <button class="m-round" data-track="4" aria-label="재생"><svg class="ic fill"><use href="#i-play"/></svg></button>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 인기 차트 -->
+    <section class="m-box m-chart">
+      <div class="m-head">
+        <h2><svg class="ic trophy"><use href="#i-trophy"/></svg>인기 차트 TOP 5</h2>
+        <a href="#" class="more">더보기 <svg class="ic"><use href="#i-right"/></svg></a>
+      </div>
+      <ol class="m-rank" id="rank"></ol>
+    </section>
+
+    <!-- 뮤직 추천 -->
+    <section class="m-box m-reco">
+      <div class="m-head">
+        <h2><svg class="ic fill blue"><use href="#i-sparkle"/></svg>뮤직 추천</h2>
+      </div>
+      <div class="m-banner">
+        <img src="images/turntable.jpg" alt="">
+        <p>오늘도 좋은 음악과<br>함께하세요! ♡</p>
+        <button class="m-banner-btn" data-track="0">지금 바로 듣기 <svg class="ic"><use href="#i-arrow"/></svg></button>
+      </div>
+    </section>
+
+    <!-- 마스코트 -->
+    <div class="m-mascot">
+      <svg class="ic note s1"><use href="#i-music"/></svg>
+      <svg class="ic note s2"><use href="#i-heart"/></svg>
+      <svg class="ic note s3"><use href="#i-music"/></svg>
+      <img src="images/music-mascot.png" alt="고양이를 안은 캐릭터">
+    </div>
+  </main>
+
+  <footer class="footer">© 2025 우리의 홈페이지 · Made with GitHub Pages</footer>
+
+  <script src="music.js"></script>
+</body>
+</html>

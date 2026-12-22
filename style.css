@@ -127,8 +127,8 @@ button { font: inherit; border: none; background: none; cursor: pointer; }
 
 /* 캐릭터 그림 */
 .hero-img {
-  position: absolute; right: 4%; bottom: 0; z-index: 2;
-  width: 58%; height: 92%; display: flex; align-items: flex-end; justify-content: center;
+  position: absolute; right: 0; bottom: 0; z-index: 2;
+  width: 66%; height: 92%; display: flex; align-items: flex-end; justify-content: flex-end;
 }
 .hero-img img { max-width: 100%; max-height: 100%; object-fit: contain; }
 .img-hint { display: none; }
@@ -141,7 +141,7 @@ button { font: inherit; border: none; background: none; cursor: pointer; }
 }
 
 .bubble {
-  position: absolute; right: 7%; top: 220px; z-index: 3;
+  position: absolute; right: 6%; top: 190px; z-index: 3;
   background: #fff; padding: 16px 26px; border-radius: 50%;
   font-family: "Gaegu", cursive; font-size: 26px; color: var(--navy);
   transform: rotate(-12deg); box-shadow: var(--shadow);
